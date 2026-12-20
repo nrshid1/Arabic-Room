@@ -1,4 +1,3 @@
-<meta charset="utf-8">
 <title>Ruang Arabic, prototipe aplikasi membaca bahasa Arab</title>
 <meta name="claude:search" content="Prototipe interaktif aplikasi mobile Ruang Arabic untuk melatih membaca bahasa Arab tingkat pemula. Pengguna membaca teks pendek berharakat, menyalakan atau mematikan harakat, mengetuk kata untuk melihat arti, lalu mengerjakan kuis pemahaman. Tampilan seperti layar ponsel dengan delapan layar.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
